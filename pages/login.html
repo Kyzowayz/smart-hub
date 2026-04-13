@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SmartHome+ login and account creation page.">
+  <title>SmartHome+ | Login</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar" aria-label="Main navigation">
+    <a class="logo" href="../index.html">
+      <img src="../images/logo.png" alt="SmartHome+ logo">
+      <span>SmartHome+</span>
+    </a>
+    <div class="nav-links">
+      <a class="" href="../index.html">Home</a>
+      <a class="" href="about.html">About Us</a>
+      <a class="" href="iot.html">What is IoT</a>
+      <a class="" href="devices.html">Devices</a>
+      <a class="" href="security.html">Security & Privacy</a>
+      <a class="" href="contact.html">Contact</a>
+      <a class="active" href="login.html">Login</a>
+    </div>
+  </nav>
+</header>
+
+  <section class="page-banner">
+    <h1>Login</h1>
+    <p>Sign in to your account or create a new one.</p>
+  </section>
+
+<main class="container">
+  <section class="login-shell">
+    <div class="card fade-in login-card">
+      <h2 class="section-title">Login</h2>
+      <form>
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username">
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password">
+
+        <button type="button" class="btn" style="margin-top:1rem;">Login</button>
+      </form>
+      <p class="small-note">Use your existing username and password to sign in.</p>
+      <p class="small-note">Do not have an account yet?</p>
+      <a class="btn small-btn secondary-btn" href="signup.html">Create an Account</a>
+    </div>
+  </section>
+</main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>&copy; <span id="year"></span> SmartHome+. All rights reserved.</p>
+      <p><a href="../index.html">Home</a> | <a href="../pages/contact.html">Contact</a></p>
+    </div>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>

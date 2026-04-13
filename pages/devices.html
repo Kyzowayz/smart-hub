@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="SmartHome+ educates users about IoT, smart home devices, privacy, and security."
+    />
+    <title>SmartHome+ | Devices</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="logo" href="../index.html">
+          <img src="../images/logo.png" alt="SmartHome+ logo" />
+          <span>SmartHome+</span>
+        </a>
+        <div class="nav-links">
+          <a class="" href="../index.html">Home</a>
+          <a class="" href="about.html">About Us</a>
+          <a class="" href="iot.html">What is IoT</a>
+          <a class="active" href="devices.html">Devices</a>
+          <a class="" href="security.html">Security & Privacy</a>
+          <a class="" href="contact.html">Contact</a>
+          <a class="" href="login.html">Login</a>
+        </div>
+      </nav>
+    </header>
+
+    <section class="page-banner">
+      <h1>Smart Home Devices</h1>
+      <p>
+        Explore useful devices that improve comfort, automation, and security.
+      </p>
+    </section>
+
+    <main class="container">
+      <section class="grid-3">
+        <article class="card fade-in">
+          <img
+            src="../images/Smart Thermostat.jpg"
+            alt="Smart thermostat on a home wall"
+          />
+          <h3>Smart Thermostat</h3>
+          <p>
+            Controls room temperature automatically and can reduce energy use.
+          </p>
+          <button class="btn" onclick="toggleText('thermostatInfo')">
+            More Info
+          </button>
+          <p id="thermostatInfo" class="small-note" style="display: none">
+            Smart thermostats learn schedules and can be controlled using mobile
+            apps.
+          </p>
+        </article>
+
+        <article class="card fade-in">
+          <img src="../images/smart lock.png" alt="Smart lock on a front door" />
+          <h3>Smart Lock</h3>
+          <p>
+            Improves access control and lets users lock or unlock doors
+            remotely.
+          </p>
+          <button class="btn" onclick="toggleText('lockInfo')">
+            More Info
+          </button>
+          <p id="lockInfo" class="small-note" style="display: none">
+            Many smart locks support PIN access, app control, and temporary
+            guest codes.
+          </p>
+        </article>
+
+        <article class="card fade-in">
+          <img src="../images/motion sensor.png" alt="Home motion sensor device" />
+          <h3>Motion Sensor</h3>
+          <p>
+            Detects movement and can trigger alerts, lights, or security
+            routines.
+          </p>
+          <button class="btn" onclick="toggleText('sensorInfo')">
+            More Info
+          </button>
+          <p id="sensorInfo" class="small-note" style="display: none">
+            Motion sensors are useful for security and also for automating
+            lighting.
+          </p>
+        </article>
+
+        <article class="card fade-in">
+          <img
+            src="../images/security camera.jpg"
+            alt="Smart security camera installed on home wall"
+          />
+          <h3>Security Camera</h3>
+          <p>Supports live viewing, recording, and motion-based alerts.</p>
+          <button class="btn" onclick="toggleText('cameraInfo')">
+            More Info
+          </button>
+          <p id="cameraInfo" class="small-note" style="display: none">
+            Security cameras can provide real-time monitoring, cloud storage,
+            and alerts when unusual activity is detected.
+          </p>
+        </article>
+
+        <article class="card fade-in">
+          <img
+            src="../images/voice assistant.jpg"
+            alt="Smart speaker and voice assistant device"
+          />
+          <h3>Voice Assistant</h3>
+          <p>Lets users control devices with voice commands and routines.</p>
+          <button class="btn" onclick="toggleText('assistantInfo')">
+            More Info
+          </button>
+          <p id="assistantInfo" class="small-note" style="display: none">
+            Voice assistants can answer questions, play media, and control
+            multiple smart home devices from one place.
+          </p>
+        </article>
+
+        <article class="card fade-in">
+          <img
+            src="../images/smart light.jpg"
+            alt="Smart lights creating mood lighting in a room"
+          />
+          <h3>Smart Lights</h3>
+          <p>
+            Allows remote control, brightness changes, and scheduled lighting.
+          </p>
+          <button class="btn" onclick="toggleText('lightsInfo')">
+            More Info
+          </button>
+          <p id="lightsInfo" class="small-note" style="display: none">
+            Smart lights can change color, dim automatically, and work with
+            schedules or motion sensors for convenience.
+          </p>
+        </article>
+      </section>
+
+      <section class="table-wrap fade-in">
+        <table>
+          <thead>
+            <tr>
+              <th>Device</th>
+              <th>Main Function</th>
+              <th>Benefit</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Thermostat</td>
+              <td>Temperature control</td>
+              <td>Energy saving</td>
+            </tr>
+            <tr>
+              <td>Smart Lock</td>
+              <td>Access control</td>
+              <td>Improved security</td>
+            </tr>
+            <tr>
+              <td>Camera</td>
+              <td>Video monitoring</td>
+              <td>Safety and evidence</td>
+            </tr>
+            <tr>
+              <td>Motion Sensor</td>
+              <td>Movement detection</td>
+              <td>Automation and alerts</td>
+            </tr>
+            <tr>
+              <td>Voice Assistant</td>
+              <td>Voice control</td>
+              <td>Hands-free convenience</td>
+            </tr>
+            <tr>
+              <td>Smart Lights</td>
+              <td>Lighting control</td>
+              <td>Comfort and energy savings</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <p>&copy; <span id="year"></span> SmartHome+. All rights reserved.</p>
+        <p>
+          <a href="../index.html">Home</a> |
+          <a href="../pages/contact.html">Contact</a>
+        </p>
+      </div>
+    </footer>
+    <script src="../script.js"></script>
+  </body>
+</html>

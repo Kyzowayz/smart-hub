@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SmartHome+ contact page for questions, feedback, and smart home support.">
+  <title>SmartHome+ | Contact</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar" aria-label="Main navigation">
+    <a class="logo" href="../index.html">
+      <img src="../images/logo.png" alt="SmartHome+ logo">
+      <span>SmartHome+</span>
+    </a>
+    <div class="nav-links">
+      <a class="" href="../index.html">Home</a>
+      <a class="" href="about.html">About Us</a>
+      <a class="" href="iot.html">What is IoT</a>
+      <a class="" href="devices.html">Devices</a>
+      <a class="" href="security.html">Security & Privacy</a>
+      <a class="active" href="contact.html">Contact</a>
+      <a class="" href="login.html">Login</a>
+    </div>
+  </nav>
+</header>
+
+  <section class="page-banner">
+    <h1>Contact Us</h1>
+    <p>Get in touch with SmartHome+ for questions, feedback, or support.</p>
+  </section>
+
+<main class="container">
+  <section class="grid-2">
+    <div class="card fade-in">
+      <h2 class="section-title">Send a Message</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" aria-describedby="nameError">
+        <div class="error" id="nameError"></div>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" aria-describedby="emailError">
+        <div class="error" id="emailError"></div>
+
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic">
+          <option value="general">General Question</option>
+          <option value="devices">Smart Devices</option>
+          <option value="privacy">Privacy and Security</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" aria-describedby="messageError"></textarea>
+        <div class="error" id="messageError"></div>
+
+        <button type="submit" class="btn" style="margin-top:1rem;">Send Message</button>
+        <div class="success-box" id="successBox">Your form was validated successfully.</div>
+      </form>
+    </div>
+
+    <div class="card fade-in">
+      <h2 class="section-title">Need Account Access?</h2>
+      <p>If you want to sign in or create a new account, use the separate login page.</p>
+      <p class="small-note">Example support email: support@smarthomeplus.demo</p>
+      <p class="small-note">Example response time: within 1 to 2 working days.</p>
+      <a class="btn" href="login.html" style="margin-top:1rem;">Go to Login Page</a>
+    </div>
+  </section>
+</main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>&copy; <span id="year"></span> SmartHome+. All rights reserved.</p>
+      <p><a href="../index.html">Home</a> | <a href="../pages/contact.html">Contact</a></p>
+    </div>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>
